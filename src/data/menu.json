@@ -1,0 +1,250 @@
+{
+  "categories": ["Starter", "Main Course", "Dessert", "Sides"],
+  "dishes": [
+    {
+      "id": "s1",
+      "name": "Paneer Tikka",
+      "category": "Starter",
+      "type": "Veg",
+      "description": "Succulent cubes of paneer marinated in spiced yogurt and grilled to smoky perfection in a tandoor.",
+      "image": "/src/assets/starter.png",
+      "ingredients": [
+        { "name": "Paneer (Cottage Cheese)", "quantity": "250g" },
+        { "name": "Yogurt", "quantity": "1/2 cup" },
+        { "name": "Tandoori Masala", "quantity": "2 tbsp" },
+        { "name": "Capsicum & Onion", "quantity": "1 cup (cubed)" },
+        { "name": "Lemon Juice", "quantity": "1 tbsp" }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Honey BBQ Chicken Wings",
+      "category": "Starter",
+      "type": "Non-Veg",
+      "description": "Crispy chicken wings tossed in a sweet and tangy honey barbecue glaze.",
+      "image": "/src/assets/starter.png",
+      "ingredients": [
+        { "name": "Chicken Wings", "quantity": "500g" },
+        { "name": "BBQ Sauce", "quantity": "1/2 cup" },
+        { "name": "Honey", "quantity": "3 tbsp" },
+        { "name": "Garlic Powder", "quantity": "1 tsp" },
+        { "name": "Olive Oil", "quantity": "2 tbsp" }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Veg Spring Rolls",
+      "category": "Starter",
+      "type": "Veg",
+      "description": "Crispy, golden pastry rolls filled with seasoned sautéed vegetables.",
+      "image": "/src/assets/starter.png",
+      "ingredients": [
+        { "name": "Spring Roll Wrappers", "quantity": "10 sheets" },
+        { "name": "Shredded Cabbage", "quantity": "1.5 cups" },
+        { "name": "Shredded Carrots", "quantity": "1 cup" },
+        { "name": "Soy Sauce", "quantity": "2 tsp" },
+        { "name": "Ginger-Garlic Paste", "quantity": "1 tsp" }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Mushroom Galouti Kebab",
+      "category": "Starter",
+      "type": "Veg",
+      "description": "Melt-in-your-mouth spiced mushroom patties cooked on a flat tawa.",
+      "image": "/src/assets/starter.png",
+      "ingredients": [
+        { "name": "Button Mushrooms", "quantity": "300g" },
+        { "name": "Cashew Paste", "quantity": "2 tbsp" },
+        { "name": "Garam Masala", "quantity": "1 tsp" },
+        { "name": "Ghee", "quantity": "2 tbsp" },
+        { "name": "Roasted Gram Flour", "quantity": "3 tbsp" }
+      ]
+    },
+    {
+      "id": "m1",
+      "name": "Paneer Butter Masala",
+      "category": "Main Course",
+      "type": "Veg",
+      "description": "Rich and creamy cottage cheese curry cooked in a smooth tomato-cashew gravy.",
+      "image": "/src/assets/main_course.png",
+      "ingredients": [
+        { "name": "Paneer Cubes", "quantity": "300g" },
+        { "name": "Tomato Purée", "quantity": "1.5 cups" },
+        { "name": "Cashew Nuts", "quantity": "10-12 pieces" },
+        { "name": "Butter", "quantity": "3 tbsp" },
+        { "name": "Heavy Cream", "quantity": "2 tbsp" },
+        { "name": "Kasuri Methi", "quantity": "1 tsp" }
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "Mughlai Butter Chicken",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "description": "Tender tandoori chicken simmered in a luscious, spiced tomato, butter, and cream sauce.",
+      "image": "/src/assets/main_course.png",
+      "ingredients": [
+        { "name": "Boneless Chicken", "quantity": "500g" },
+        { "name": "Tomato Paste", "quantity": "1 cup" },
+        { "name": "Heavy Cream", "quantity": "1/2 cup" },
+        { "name": "Butter", "quantity": "4 tbsp" },
+        { "name": "Ginger-Garlic Paste", "quantity": "1.5 tbsp" },
+        { "name": "Kashmiri Chili Powder", "quantity": "1 tbsp" }
+      ]
+    },
+    {
+      "id": "m3",
+      "name": "Hyderabadi Veg Biryani",
+      "category": "Main Course",
+      "type": "Veg",
+      "description": "Fragrant basmati rice layered with spiced vegetables, saffron, and fresh mint leaves.",
+      "image": "/src/assets/main_course.png",
+      "ingredients": [
+        { "name": "Basmati Rice", "quantity": "2 cups" },
+        { "name": "Mixed Vegetables (Carrot, Peas, Beans)", "quantity": "1.5 cups" },
+        { "name": "Saffron Threads", "quantity": "A pinch" },
+        { "name": "Fried Onions", "quantity": "1/2 cup" },
+        { "name": "Yogurt", "quantity": "1/2 cup" },
+        { "name": "Mint & Cilantro", "quantity": "1/2 cup (chopped)" }
+      ]
+    },
+    {
+      "id": "m4",
+      "name": "Chicken Alfredo Fettuccine",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "description": "Fettuccine pasta tossed in a rich, velvety Parmesan cream sauce topped with grilled chicken.",
+      "image": "/src/assets/main_course.png",
+      "ingredients": [
+        { "name": "Fettuccine Pasta", "quantity": "250g" },
+        { "name": "Chicken Breast", "quantity": "200g (sliced)" },
+        { "name": "Heavy Cream", "quantity": "1 cup" },
+        { "name": "Parmesan Cheese", "quantity": "1/2 cup (grated)" },
+        { "name": "Garlic Cloves", "quantity": "3 (minced)" },
+        { "name": "Butter", "quantity": "2 tbsp" }
+      ]
+    },
+    {
+      "id": "d1",
+      "name": "Chocolate Lava Cake",
+      "category": "Dessert",
+      "type": "Veg",
+      "description": "Decadent chocolate cake with a warm, gooey, molten chocolate center.",
+      "image": "/src/assets/dessert.png",
+      "ingredients": [
+        { "name": "Dark Chocolate", "quantity": "120g" },
+        { "name": "Butter", "quantity": "1/3 cup" },
+        { "name": "All-Purpose Flour", "quantity": "1/4 cup" },
+        { "name": "Powdered Sugar", "quantity": "1/2 cup" },
+        { "name": "Milk / Egg-replacer", "quantity": "4 tbsp" }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "New York Style Cheesecake",
+      "category": "Dessert",
+      "type": "Non-Veg",
+      "description": "Rich and velvety baked cheesecake on a crisp buttery graham cracker crust.",
+      "image": "/src/assets/dessert.png",
+      "ingredients": [
+        { "name": "Cream Cheese", "quantity": "400g" },
+        { "name": "Graham Cracker Crumbs", "quantity": "1.5 cups" },
+        { "name": "Eggs", "quantity": "2 large" },
+        { "name": "Sugar", "quantity": "3/4 cup" },
+        { "name": "Butter (melted)", "quantity": "4 tbsp" },
+        { "name": "Vanilla Extract", "quantity": "1 tsp" }
+      ]
+    },
+    {
+      "id": "d3",
+      "name": "Shahi Gulab Jamun",
+      "category": "Dessert",
+      "type": "Veg",
+      "description": "Soft fried dough balls made of milk solids, soaked in cardamom-infused rose sugar syrup.",
+      "image": "/src/assets/dessert.png",
+      "ingredients": [
+        { "name": "Khoya (Milk Solids)", "quantity": "200g" },
+        { "name": "All-Purpose Flour", "quantity": "2 tbsp" },
+        { "name": "Cardamom Powder", "quantity": "1/2 tsp" },
+        { "name": "Sugar", "quantity": "1.5 cups" },
+        { "name": "Water", "quantity": "1 cup" },
+        { "name": "Rose Water", "quantity": "1 tsp" }
+      ]
+    },
+    {
+      "id": "d4",
+      "name": "Classic Tiramisu",
+      "category": "Dessert",
+      "type": "Non-Veg",
+      "description": "Elegant Italian dessert layered with coffee-soaked ladyfingers and whipped mascarpone cream.",
+      "image": "/src/assets/dessert.png",
+      "ingredients": [
+        { "name": "Mascarpone Cheese", "quantity": "250g" },
+        { "name": "Espresso Coffee", "quantity": "1 cup (cooled)" },
+        { "name": "Ladyfinger Biscuits", "quantity": "12-14 pieces" },
+        { "name": "Egg Yolks", "quantity": "3" },
+        { "name": "Sugar", "quantity": "1/2 cup" },
+        { "name": "Cocoa Powder", "quantity": "2 tbsp" }
+      ]
+    },
+    {
+      "id": "s_side1",
+      "name": "Cheese Garlic Bread",
+      "category": "Sides",
+      "type": "Veg",
+      "description": "Toasted baguette slices rubbed with garlic butter and topped with bubbling melted mozzarella.",
+      "image": "/src/assets/sides.png",
+      "ingredients": [
+        { "name": "Baguette Bread", "quantity": "1 loaf" },
+        { "name": "Butter", "quantity": "4 tbsp (softened)" },
+        { "name": "Garlic", "quantity": "4 cloves (minced)" },
+        { "name": "Mozzarella Cheese", "quantity": "1 cup (shredded)" },
+        { "name": "Fresh Parsley", "quantity": "1 tbsp (chopped)" }
+      ]
+    },
+    {
+      "id": "s_side2",
+      "name": "Golden French Fries",
+      "category": "Sides",
+      "type": "Veg",
+      "description": "Crispy, double-fried potato fries seasoned with sea salt.",
+      "image": "/src/assets/sides.png",
+      "ingredients": [
+        { "name": "Russet Potatoes", "quantity": "3 large" },
+        { "name": "Sea Salt", "quantity": "1 tsp" },
+        { "name": "Vegetable Oil", "quantity": "For deep frying" }
+      ]
+    },
+    {
+      "id": "s_side3",
+      "name": "Crispy Chicken Nuggets",
+      "category": "Sides",
+      "type": "Non-Veg",
+      "description": "Bite-sized chicken breast pieces coated in crispy seasoned breadcrumbs.",
+      "image": "/src/assets/sides.png",
+      "ingredients": [
+        { "name": "Chicken Breast", "quantity": "300g" },
+        { "name": "Breadcrumbs", "quantity": "1 cup" },
+        { "name": "Egg", "quantity": "1 (beaten)" },
+        { "name": "All-Purpose Flour", "quantity": "1/2 cup" },
+        { "name": "Garlic & Onion Powder", "quantity": "1 tsp each" }
+      ]
+    },
+    {
+      "id": "s_side4",
+      "name": "Cheese Garlic Naan",
+      "category": "Sides",
+      "type": "Veg",
+      "description": "Leavened flatbread stuffed with cheese, cooked in a tandoor, and brushed with garlic butter.",
+      "image": "/src/assets/sides.png",
+      "ingredients": [
+        { "name": "All-Purpose Flour (Maida)", "quantity": "2 cups" },
+        { "name": "Yeast", "quantity": "1 tsp" },
+        { "name": "Garlic", "quantity": "2 tbsp (finced)" },
+        { "name": "Cheddar & Mozzarella", "quantity": "1/2 cup (grated)" },
+        { "name": "Butter", "quantity": "2 tbsp" }
+      ]
+    }
+  ]
+}
